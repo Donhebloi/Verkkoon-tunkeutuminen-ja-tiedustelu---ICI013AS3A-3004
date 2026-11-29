@@ -134,8 +134,11 @@ sudo airmon-ng start wlan0
 sudo iwconfig wlan0mon channel 11
 mdk4 wlan0mon p -t F0:9F:C2:6A:88:26 -f ~/wifi-rockyou.txt
 ````
+
 Eli asetetaan verkkokortti käyttämään kanavaa 11, jonka jälkeen **mdk4** lähettää probe pyyntöjä muokatun sanalistan sisältämillä verkkojen nimillä.  
-Piiloitettu ESSID saadaan selville kun tukiasema vastaa oikealla verkon nimellä lähetettyyn pyyntöön.  
+Piiloitettu ESSID saadaan selville kun tukiasema vastaa oikealla verkon nimellä lähetettyyn pyyntöön.   
+
+
 <img width="1300" height="811" alt="ESSID2" src="https://github.com/user-attachments/assets/40b50c77-3219-448c-bbbb-0b141d9ffdaa" />  
 
 
