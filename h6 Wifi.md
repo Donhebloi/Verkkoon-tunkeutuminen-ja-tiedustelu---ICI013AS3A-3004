@@ -3,7 +3,7 @@
 ## a) Wifi challenge lab harjoitukset
 
 Tehtävät suoritettiin **WiFiChallenge Lab v2.5.1** virtuaalikoneella. Virtuaalikoneen sai ladattua opettajan antamista materiaaleista, jonka jälkeen importtasin sen **Oracle VirtualBox Manageriin**.
-VirtualBoxin vasemmasta yläreunasta **File** -> **Import Virtual Appliance** ja avautuvasta valikosta virtuaalikoneen tiedosto.  
+VirtualBoxin vasemmasta yläreunasta **File** -> **Import Virtual Appliance** -> avautuvasta valikosta virtuaalikoneen tiedosto -> **Finish**.  
 
 
 <img width="519" height="466" alt="image" src="https://github.com/user-attachments/assets/57568214-06ff-483d-aae5-aa3ce2ea3ce7" />  
