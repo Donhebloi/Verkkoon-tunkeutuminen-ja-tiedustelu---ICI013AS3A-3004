@@ -12,7 +12,7 @@ VirtualBoxin vasemmasta yläreunasta **File** -> **Import Virtual Appliance** ja
 En ole aikaisemmin käyttänyt kyseistä virtuaalikonetta ja sen sisältämiä työkaluja, enkä ole tehnyt näitä tehtäviä ennestään, joten valitsin tehtäväksi ihan vaan neljä ensimmäistä "Recon" haastetta ja pidin WiFiChallenge Lab:in Walkthrough:n taustalla auki.  
 
 
-**01. What is the channel that the wifi-global Access Point is currently using?**
+### **01. What is the channel that the wifi-global Access Point is currently using?**
 
 
 Aloitin tekemällä oman wifi hakemiston, **mkdir ~/wifi**
@@ -56,7 +56,7 @@ Varmistin tämän vielä palauttamalla vastauksen WiFiChallenge Lab sivustolle.
 <img width="396" height="815" alt="image" src="https://github.com/user-attachments/assets/053f08da-a563-4f72-a71d-9c9924193410" />  
 
 
-**02. What is the MAC of the wifi-IT client?**  
+### **02. What is the MAC of the wifi-IT client?**  
 
 
 Tässä tehtävässä selvitetään **wifi-IT** client:in MAC osoite.  
@@ -86,7 +86,7 @@ Varmistus palauttamalla osoite sivustolle:
 <img width="405" height="475" alt="image" src="https://github.com/user-attachments/assets/91b7c8e6-6b66-464a-9609-96019d688599" />   
 
 
-**03. What is the probe of 78:C1:A7:BF:72:46?**
+### **03. What is the probe of 78:C1:A7:BF:72:46?**
 
 
 Mulla oli edelleen edellisen tehtävän taulukko auki, josta tuo probe selvisi:  
@@ -104,7 +104,7 @@ Probe on **wifi-offices**
 Ekana kokeilin palauttaa sivustolle **wifi-offices,Jason**, mikä ei toiminut. Tämän jälkeen kokeilin palauttaa vaan **wifi-offices** ja se meni läpi.  
 
 
-**04. What is the ESSID of the hidden AP (mac F0:9F:C2:6A:88:26)?**  
+### **04. What is the ESSID of the hidden AP (mac F0:9F:C2:6A:88:26)?**  
 
 Tässä pitää selvittää F0:9F:C2:6A:88:26 MAC-osoitteen piilotettu **ESSID**.   
 Aloitin ajamalla taas **sudo airodump-ng wlan0mon -w ~/wifi/scan --manufacturer --wps --band abg** komennon ja etsimällä rivin missä kyseinen MAC-osoite on.  
