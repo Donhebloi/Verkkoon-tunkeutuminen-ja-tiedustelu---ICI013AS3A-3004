@@ -126,20 +126,20 @@ Kopioin sitten **sudo cp /root/rockyou-top100000.txt ~/rockyou-top100000.txt** k
 <img width="886" height="84" alt="image" src="https://github.com/user-attachments/assets/f57900a2-08a6-4bb6-afb4-82d5814d67f1" />  
 
 
-Tästä sitten ajoin uudestaan **cat ~/rockyou-top100000.txt | awk '{print "wifi-" $1}' > ~/wifi-rockyou.txt** komennon ja pääsin etenemään.  
+Tässä siis muokataan valmista **rockyou** sanalistaa, lisäämällä sanojen eteen **wifi** etuliite. Tästä sitten ajoin uudestaan **cat ~/rockyou-top100000.txt | awk '{print "wifi-" $1}' > ~/wifi-rockyou.txt** komennon ja pääsin etenemään.  
 Ajoin sitten seuraavat komennot:
 
 ````
 sudo airmon-ng start wlan0
 sudo iwconfig wlan0mon channel 11
-mkd4 wlan0mon p -t F0:9F:C2:6A:88:26 -f ~/wifi-rockyou.txt
+mdk4 wlan0mon p -t F0:9F:C2:6A:88:26 -f ~/wifi-rockyou.txt
 ````
-
-
+Eli asetetaan verkkokortti käyttämään kanavaa 11, jonka jälkeen **mdk4** lähettää probe pyyntöjä muokatun sanalistan sisältämillä verkkojen nimillä.  
+Piiloitettu ESSID saadaan selville kun tukiasema vastaa oikealla verkon nimellä lähetettyyn pyyntöön.  
 <img width="1300" height="811" alt="ESSID2" src="https://github.com/user-attachments/assets/40b50c77-3219-448c-bbbb-0b141d9ffdaa" />  
 
 
-Tästä selvisi piilotettu ESSID, "wifi-free"
+Tästä selvisi piiloitettu ESSID, "wifi-free"
 
 
 <img width="419" height="559" alt="image" src="https://github.com/user-attachments/assets/01110303-2534-498c-aac8-8e4d1874de31" />  
