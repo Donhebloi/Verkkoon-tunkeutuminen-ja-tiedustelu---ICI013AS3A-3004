@@ -159,9 +159,8 @@ Vaikka raporttia varten tein vaan neljä ensimmäistä tehtävää, niin ne oliv
 ## c) Miten suhtautumisesi WLANin turvallisuuteen muuttui sen jälkeen kun teit harjoitukset?
 
 Alan suhtautumaan WLAN verkkojen turvallisuuteen nyt aikaisempaa vakavammin. 
-En ole oikeastaan aikaisemmin edes ajatellut kunnolla, että miten helposti kaikkia tietoja saa selville, ihan vaan muutamalla työkalulla.  
+En ole oikeastaan aikaisemmin edes ajatellut kunnolla, että miten helposti kaikkia tietoja saa selville, ihan vaan muutamalla työkalulla. Pidän nyt myös sen mielessä, että langattoman verkon turvallisuudessa pitää muistaa huomioida muutakin kuin itse tukiasema, sillä verkkoon yhdistetyt laitteet ja niiden tiedot voi paljastaa tietoja verkon käyttäjistä.    
 Jos pelkällä verkon tarkkailulla saa jo tän verran tietoa selville, niin mitä kaikkea sitten voisi saada aikaan jos tunkeutuisi vielä syvemmälle verkkoon?   
-Pidän nyt myös sen mielessä, että langattoman verkon turvallisuudessa pitää muistaa huomioida muutakin kuin itse tukiasema, sillä verkkoon yhdistetyt laitteet ja niiden tiedot voi paljastaa tietoja verkon käyttäjistä.  
 
 
 ### Lähteet
