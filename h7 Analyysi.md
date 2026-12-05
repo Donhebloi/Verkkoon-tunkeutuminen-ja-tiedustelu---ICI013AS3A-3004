@@ -49,7 +49,7 @@
    - Analysoi eri pakettien sisältöä
    - TLS pakettien liikenne on salattua, jonka sisälöä ei voi ihmetellä suoraan ilman tarvittavia salauksen purkutietoja. Kuitenkin yhteyden metatietoja voi analysoida.
   
-   3. Radiosignaalien analysointia, rtl_433 ja URH
+  3. Radiosignaalien analysointia, rtl_433 ja URH
       ````
       rtl_433 = Vastaanota ja tunnista radiolaitteiden lähettämiä signaaleja
       URH = Universal Radio Hacker, analysoi ja demoduloi radiosignaaleja
@@ -64,7 +64,7 @@
       4. Demoduloi signaali
       5. Ihmettele muodostunutta bittijonoa ja selvitä sen sisältöä
 
-    4. RFID ja NFC
+  4. RFID ja NFC
        RFID on radiotaajuuksiin perustuva tunnistustekniikka, jolla voi tunnistaa ja lukea tunnisteita langattomasti.
        NFC on lyhyen kantaman langaton tiedonsiirtotekniikka. NFC on RFID:n "alaluokka".
        RFID ja NFC on käytössä mm:
@@ -103,8 +103,8 @@
        Tilakoodit voivat olla esim.
        **90 00** = Komento onnistui
        **6A 82** = Pyydettyä tiedostoa tai kohdetta ei löytynyt.
-
-       5. ARP, ICMP ja TCP hyökkäyksiä
+       
+5.  ARP, ICMP ja TCP hyökkäyksiä
        **ARP poisoning**
        - ARP selvittää IP-osoitetta vastaavan MAC-osoitteen
        - ARP poisoningissa vääristetään väärennetyillä ARP-viesteillä laitteen ARP-välimuistia
@@ -130,7 +130,7 @@
        - Palvelimelle jää puoliavoimia yhteyksiä
        - Oikeat käyttäjät eivät välttämättä saa yhteyttä, koska palvelimen resurssit tai yhteysjonot ovat täynnä
 
-       5. WiFi
+ 6. WiFi
        WifiChallenges tehtävissä käyttämäni työkalut:
        ````
        airmon-ng = Käynnistää WLAN-verkkokortin monitorointitilan 
