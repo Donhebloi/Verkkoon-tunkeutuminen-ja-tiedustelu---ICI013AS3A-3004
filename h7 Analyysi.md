@@ -2,6 +2,8 @@
 
 ## x) Luntti. Tee tiivistelmä, "cheatsheet" kurssin alueesta. "Is it actionable?"
 
+Kurssin alueista olisi saanut huimasti enemmän tietoa kirjoitettua, mutta tässä nyt erittäin tiivistetysti jokaisesta alueesta.  
+
 1. Radioliikenne, WebSDR
 
    **WebSDR**: Vastaanota ja kuuntele eri radiotaajuuksia selaimella.
@@ -241,6 +243,14 @@ Laitteen tarjoamat palvelut
 
 Tosiaan, tallenne on yli 20 vuotta vanha, joten tässä sai selville laitteen, PIN-koodin, avaimen ja laitteen palvelut, ilman että oli itse osallisena yhteydessä.  
 Nykyään kun on paremmat suojautumiskeinot kuin 20 vuotta sitten, niin ei varmasti ihan näin helposti saisi näitä tietoja selville.  
+
+### Lähteet
+
+Tehtävänanto - https://terokarvinen.com/verkkoon-tunkeutuminen-ja-tiedustelu/  
+Sample Captures, bluetooth - https://wiki.wireshark.org/SampleCaptures#bluetooth  
+Display Filter Reference: Bluetooth - https://www.wireshark.org/docs/dfref/b/bluetooth.html  
+NEC e616 - https://en.wikipedia.org/wiki/NEC_e616  
+Murata Manufacturing - https://en.wikipedia.org/wiki/Murata_Manufacturing  
 
 
 
