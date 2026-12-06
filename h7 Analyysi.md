@@ -155,7 +155,7 @@ Siirryin sivustolla kohtaan "Sample Captures" ja valitsin **Bluetooth** osiosta 
 <img width="774" height="265" alt="kuva" src="https://github.com/user-attachments/assets/6e951cba-169c-4664-9eb8-e6e2a22ed284" />  
 
 Kun sain tiedoston ladattua, avasin sen wiresharkissa, **File** -> **Open**.  
-Tiedoston avattua, ensimmäisestä paketista selvisi että tallenne on jo yli 20 vuotta vanha, joten voisi olettaa että nykyistä bluetooth liikennettä on huomattavasti hankalampaa tutkia:  
+Tiedoston avattua, ensimmäisestä paketista selvisi että tallenne on jo yli 20 vuotta vanha, joten voisin olettaa että tätä bluetooth liikennettä on huomattavasti helpompi tutkia:  
 
 <img width="1053" height="523" alt="Screenshot 2026-12-06 113454" src="https://github.com/user-attachments/assets/696f2cf0-1533-4db2-9af2-78f6e94934a2" />  
 
