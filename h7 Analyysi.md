@@ -23,7 +23,7 @@ Kurssin alueista olisi saanut huimasti enemmän tietoa kirjoitettua, mutta täss
    | ip addr | Näyttää IP ja MAC osoitteet |
    | ip route | Näyttää reititystaulun |
 
-   Wireshark
+   Wireshark  
    Wireshark on verkkoliikenteen analysointityökalu, jolla voi kaapata ja tutkia verkossa kulkevia paketteja.  
    - Kaappaa verkkoliikennettä valitsemalla oikea verkkoliitäntä, esim. eth0, wlan0 tai enp1s0
    - Aloita liikenteen kaappaaminen sinisestä eväkuvakkeesta
