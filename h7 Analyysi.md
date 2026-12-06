@@ -11,7 +11,7 @@ Kurssin alueista olisi saanut huimasti enemmän tietoa kirjoitettua, mutta täss
    ````
    AM = Amplituudimodulaatio, muutetaan signaalin amplituudia
    FM = Taajuusmodulaatio, muutetaan signaalin taajuutta
-   LSB = Lower Sideband eli alempi sivukaista, käytetään amatööriradioissa
+   LSB = Lower Sideband eli alempi sivukaista heikompia signaaleja varten, käytetään amatööriradioissa
    ````
 
 2. Verkkoliikenne ja Wireshark
