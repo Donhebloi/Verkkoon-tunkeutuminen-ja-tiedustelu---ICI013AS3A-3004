@@ -88,7 +88,7 @@ Kurssin alueista olisi saanut huimasti enemmän tietoa kirjoitettua, mutta täss
        Eri suojauskeinoja ovat esim. vahva salaus, kaksisuuntainen tunnistautuminen, käyttöoikeuksien hallinta ja RFID suojaavat kotelot sekä lompakot.
 
        **APDU**  
-       APDU on älykorttien ja lukijalaitteiden välistä tiedonsiirtoa varten käytettävä komentorakenne.
+       APDU on älykorttien ja lukijalaitteiden välistä tiedonsiirtoa varten käytettävä komentorakenne.  
        APDU komennoilla on eri kenttiä, kuten:
        ````
        CLA = Komennon luokka
@@ -100,11 +100,11 @@ Kurssin alueista olisi saanut huimasti enemmän tietoa kirjoitettua, mutta täss
        Le = Odotetun vastauksen pituus
        ````
        Vastaus APDU voi sisältää palautettua dataa ja kaksi tilakoodia:  
-       **SW1** = vastauksen ensimmäinen tilakooditavu
-       **SW2** = Vastauksen toinen tilakooditavu
-       Tilakoodit voivat olla esim.
-       **90 00** = Komento onnistui
-       **6A 82** = Pyydettyä tiedostoa tai kohdetta ei löytynyt.
+       **SW1** = vastauksen ensimmäinen tilakooditavu  
+       **SW2** = Vastauksen toinen tilakooditavu  
+       Tilakoodit voivat olla esim.  
+       **90 00** = Komento onnistui  
+       **6A 82** = Pyydettyä tiedostoa tai kohdetta ei löytynyt.  
        
 5.  ARP, ICMP ja TCP hyökkäyksiä
        **ARP poisoning**
@@ -132,7 +132,7 @@ Kurssin alueista olisi saanut huimasti enemmän tietoa kirjoitettua, mutta täss
        - Palvelimelle jää puoliavoimia yhteyksiä
        - Oikeat käyttäjät eivät välttämättä saa yhteyttä, koska palvelimen resurssit tai yhteysjonot ovat täynnä
 
- 6. WiFi
+ 6. WiFi  
        WifiChallenges tehtävissä käyttämäni työkalut:
        ````
        airmon-ng = Käynnistää WLAN-verkkokortin monitorointitilan 
