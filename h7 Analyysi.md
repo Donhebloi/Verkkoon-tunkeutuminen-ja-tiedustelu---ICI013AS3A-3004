@@ -49,7 +49,7 @@ Kurssin alueista olisi saanut huimasti enemmän tietoa kirjoitettua, mutta täss
    - Analysoi protokollia ja portteja
    - TCP-yhteyden muodostuminen, **SYN** -> **SYN/ACK** -> **ACK**
    - Analysoi eri pakettien sisältöä
-   - TLS pakettien liikenne on salattua, jonka sisälöä ei voi ihmetellä suoraan ilman tarvittavia salauksen purkutietoja. Kuitenkin yhteyden metatietoja voi analysoida.
+   - TLS-pakettien liikenne on salattua, jonka sisältöä ei voi ihmetellä suoraan ilman tarvittavia salauksen purkutietoja. Kuitenkin yhteyden metatietoja voi analysoida.
   
   3. Radiosignaalien analysointia, rtl_433 ja URH
       ````
@@ -137,7 +137,7 @@ Kurssin alueista olisi saanut huimasti enemmän tietoa kirjoitettua, mutta täss
        ````
        airmon-ng = Käynnistää WLAN-verkkokortin monitorointitilan 
        airodump-ng = Tarkkailee langattomia verkkoja ja liikennettä
-       mkd4 = Testaa WLAN-verkkoa ja lähettää erilaisia kehyksiä
+       mdk4 = Testaa WLAN-verkkoa ja lähettää erilaisia kehyksiä
        ````
        WLAN:ia voi analysoida tarkkailemalla tukiasemia, kanavia, salausta ja langatonta liikennettä.
        ````
@@ -150,12 +150,12 @@ Kurssin alueista olisi saanut huimasti enemmän tietoa kirjoitettua, mutta täss
 ## a) Analysoi signaali. Etsi verkosta, tuota tai nauhoita esimerkkisignaali.
 
 Tehtävää varten päätin ottaa valmiin esimerkkisignaalin, **wiki.wireshark.org** sivustolta.  
-Siirryin sivustolla kohtaan "Sample Captures" ja valitsin **Bluetooth** osiosta "Bluetooth1.cap" tiedoston, koska en ole aikaisemmin tutkinut bluetooth signaaleja wiresharkilla.    
+Siirryin sivustolla kohtaan "Sample Captures" ja valitsin **Bluetooth** osiosta "Bluetooth1.cap" tiedoston, koska en ole aikaisemmin tutkinut Bluetooth signaaleja wiresharkilla.    
 
 <img width="774" height="265" alt="kuva" src="https://github.com/user-attachments/assets/6e951cba-169c-4664-9eb8-e6e2a22ed284" />  
 
 Kun sain tiedoston ladattua, avasin sen wiresharkissa, **File** -> **Open**.  
-Tiedoston avattua, ensimmäisestä paketista selvisi että tallenne on jo yli 20 vuotta vanha, joten voisin olettaa että tätä bluetooth liikennettä on huomattavasti helpompi tutkia:  
+Tiedoston avattua, ensimmäisestä paketista selvisi että tallenne on jo yli 20 vuotta vanha, joten voisin olettaa että tätä Bluetooth-liikennettä on huomattavasti helpompi tutkia:  
 
 <img width="1053" height="523" alt="Screenshot 2026-12-06 113454" src="https://github.com/user-attachments/assets/696f2cf0-1533-4db2-9af2-78f6e94934a2" />  
 
@@ -164,12 +164,12 @@ Info sarakkeesta näkee myös kiinnostavia tapahtumia, kuten:
 Sent Remote Name Request
 Remote Name Request Complete
 Sent Accept Connection Request
-Accepct Connection Request
+Accept Connection Request
 Rcvd PIN Code Request
 Sent PIN Code Request Reply
 ````
 Joita lähdin sitten tutkimaan.  
-Paketista 7. Löytyi Bluetooth HCI Event osiosta **BD_ADDR**, eli bluetooth laiteosoite:  
+Paketista 7 löytyi Bluetooth HCI Event osiosta **BD_ADDR**, eli bluetooth laiteosoite:  
 
 <img width="936" height="15" alt="kuva" src="https://github.com/user-attachments/assets/0ab90b48-f984-4e36-b5fc-2d16c11ea279" />  
 
@@ -177,7 +177,7 @@ Paketista 7. Löytyi Bluetooth HCI Event osiosta **BD_ADDR**, eli bluetooth lait
 
 BD_ADDR on Murata Manufacturing, joka googlaamalla selvisi olevan japanilainen elektroniikkakomponenttien ja -moduulien valmistaja.  
 
-Paketista 8. Selviää mikä laite on kyseessä ja mitä palveluita se tarjoaa:  
+Paketista 8 selviää mikä laite on kyseessä ja mitä palveluita se tarjoaa:  
 
 <img width="754" height="21" alt="kuva" src="https://github.com/user-attachments/assets/2868cbc2-4bdc-44e2-8005-1befc330c9ec" />  
 
@@ -197,7 +197,7 @@ Paketissa 11. client lähettää PIN-koodi pyynnön, mihin host vastaa paketissa
 
 Tästä selvisi PIN-koodi **1234**.  
 
-Paketissa 21. Hst vastaanottaa linkki avain ilmoituksen josta selvisi avain ja sen tyyppi:  
+Paketissa 21. Host vastaanottaa linkkiavain ilmoituksen josta selvisi avain ja sen tyyppi:  
 
 <img width="803" height="20" alt="kuva" src="https://github.com/user-attachments/assets/1e2046e9-a8e4-4b40-a6fe-fb77939d4c6d" />  
 <img width="404" height="97" alt="kuva" src="https://github.com/user-attachments/assets/f788a4a3-9e6d-4ce8-acf7-c44df7b55e61" />  
@@ -207,7 +207,7 @@ Link Key: ec596f3306bba9e53d7b72de47c1404a
 Key Type: Combination Key (0x00)
 ````
 
-Halusin vielä selvittää että löytyisikö tarkemmin mikä bluetooth laite on kyseessä. Löysin **wireshark.org** sivustolta bluetooth suodatin listan, jonka mukaan lähdin etsimään.  
+Halusin vielä selvittää että, löytyisikö tarkemmin mikä bluetooth laite on kyseessä. Löysin **wireshark.org** sivustolta Bluetooth suodatinlistan, jonka mukaan lähdin etsimään.  
 
 <img width="880" height="362" alt="kuva" src="https://github.com/user-attachments/assets/f0b61624-b734-4944-b398-6eb5b40cae8e" />  
 
@@ -222,7 +222,7 @@ Ekana yritin listan ensimmäistä pakettia, eli nro 64:
 
 Sieltä löytyi "Source Device Name", mutta se oli tyhjä.  
 Tästä sitten lähdin availemaan listan muita paketteja yksitellen.  
-Kaikissa paketeissa oli sama "Source Device Name" tyhjänä, kunnes sitten toiseksi viimeisestä paketista, nro 83. Löytyi laitteen nimi!  
+Kaikissa paketeissa oli sama "Source Device Name" tyhjänä, kunnes sitten toiseksi viimeisestä paketista, nro 83 löytyi laitteen nimi!  
 <img width="1191" height="16" alt="kuva" src="https://github.com/user-attachments/assets/63dea27b-3b99-480e-bfd1-eae314e25e30" />  
 <img width="537" height="274" alt="kuva" src="https://github.com/user-attachments/assets/19f16d2d-6639-48a4-aa33-18f74fe50e4b" />  
 
