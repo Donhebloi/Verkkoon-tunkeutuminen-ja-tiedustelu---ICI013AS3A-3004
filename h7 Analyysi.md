@@ -198,8 +198,7 @@ Tästä selvisi PIN-koodi **1234**.
 Paketissa 21. Hst vastaanottaa linkki avain ilmoituksen josta selvisi avain ja sen tyyppi:  
 
 <img width="803" height="20" alt="kuva" src="https://github.com/user-attachments/assets/1e2046e9-a8e4-4b40-a6fe-fb77939d4c6d" />  
-<img width="404" height="97" alt="kuva" src="https://github.com/user-
-attachments/assets/f788a4a3-9e6d-4ce8-acf7-c44df7b55e61" />  
+<img width="404" height="97" alt="kuva" src="https://github.com/user-attachments/assets/f788a4a3-9e6d-4ce8-acf7-c44df7b55e61" />  
 
 ````
 Link Key: ec596f3306bba9e53d7b72de47c1404a
